@@ -1,0 +1,589 @@
+{
+ "items": [
+  {
+   "category": "",
+   "code": "E3144",
+   "id": "71fdd2c0-4d56-4a8a-92ff-3cf3395034e9",
+   "minimum": 5,
+   "name": "capteur hall",
+   "price": 250.0,
+   "quantity": 3
+  },
+  {
+   "category": "",
+   "code": "33r",
+   "id": "34576178-5e18-4d40-9bf4-b3de24d839fe",
+   "minimum": 15,
+   "name": "resisstance",
+   "price": 5.0,
+   "quantity": 100
+  },
+  {
+   "category": "",
+   "code": "smbj15ca",
+   "id": "7f26d2f3-7cca-481a-b0dd-0dc2cda036c6",
+   "minimum": 3,
+   "name": "diode",
+   "price": 0.0,
+   "quantity": 11
+  },
+  {
+   "category": "",
+   "code": "TDA20",
+   "id": "6f1abb3c-23b6-49cf-a504-8f7ea922f2e9",
+   "minimum": 15,
+   "name": "audio amplifier",
+   "price": 0.0,
+   "quantity": 54
+  },
+  {
+   "category": "",
+   "code": "C3197",
+   "id": "c58a52af-529f-4cf9-9fee-f057c7399c70",
+   "minimum": 5,
+   "name": "transistor",
+   "price": 0.0,
+   "quantity": 1
+  },
+  {
+   "category": "",
+   "code": "BC413",
+   "id": "8448568d-d816-4878-8a09-b1629513631b",
+   "minimum": 5,
+   "name": "Transistor",
+   "price": 40.0,
+   "quantity": 1
+  },
+  {
+   "category": "",
+   "code": "C3779",
+   "id": "649a75cc-6322-424a-a0be-65dc4617acf2",
+   "minimum": 5,
+   "name": "transistor",
+   "price": 40.0,
+   "quantity": 15
+  },
+  {
+   "category": "",
+   "code": "BC639",
+   "id": "ca3266f1-ac81-4392-9aab-4c59abc5f273",
+   "minimum": 15,
+   "name": "transistor",
+   "price": 40.0,
+   "quantity": 61
+  },
+  {
+   "category": "",
+   "code": "C3198",
+   "id": "c8cda3af-7eac-4e0d-bd08-7f42996661d0",
+   "minimum": 15,
+   "name": "transistor",
+   "price": 40.0,
+   "quantity": 45
+  },
+  {
+   "category": "",
+   "code": "BC238",
+   "id": "4b0f5251-d173-4b7b-8221-bf62b72d8f57",
+   "minimum": 10,
+   "name": "transistor",
+   "price": 40.0,
+   "quantity": 16
+  },
+  {
+   "category": "",
+   "code": "S9013",
+   "id": "4d11cf9d-87e3-4901-a30d-49a4ebf3bd2c",
+   "minimum": 15,
+   "name": "transistor",
+   "price": 40.0,
+   "quantity": 92
+  },
+  {
+   "category": "",
+   "code": "S9015",
+   "id": "d15b4412-9032-41c7-af1c-7711d0de7468",
+   "minimum": 15,
+   "name": "transistor",
+   "price": 40.0,
+   "quantity": 68
+  },
+  {
+   "category": "",
+   "code": "LM7812",
+   "id": "1d2efc07-1ecf-42aa-83bf-8ae0a4b45ca4",
+   "minimum": 5,
+   "name": "RUGULATEUR",
+   "price": 100.0,
+   "quantity": 16
+  },
+  {
+   "category": "",
+   "code": "L130V",
+   "id": "ff424cf0-d003-4aa5-9112-02c6aae70799",
+   "minimum": 15,
+   "name": "transistor",
+   "price": 150.0,
+   "quantity": 26
+  },
+  {
+   "category": "",
+   "code": "BDW83C",
+   "id": "98b4c105-7af7-42b2-8c17-9925c919c6bf",
+   "minimum": 2,
+   "name": "transistor npn",
+   "price": 200.0,
+   "quantity": 5
+  },
+  {
+   "category": "",
+   "code": "B817",
+   "id": "97cdb3b8-9774-4ea5-8f73-1b46b05a58bd",
+   "minimum": 5,
+   "name": "transistor",
+   "price": 250.0,
+   "quantity": 1
+  },
+  {
+   "category": "",
+   "code": "BD440",
+   "id": "8fa5d936-7d05-4257-be7e-0baf84665e20",
+   "minimum": 15,
+   "name": "transistor",
+   "price": 40.0,
+   "quantity": 80
+  },
+  {
+   "category": "",
+   "code": "BU205/208",
+   "id": "6b2c080c-05dc-479e-b3e9-fd47679fedb1",
+   "minimum": 15,
+   "name": "transistor NPN",
+   "price": 400.0,
+   "quantity": 8
+  },
+  {
+   "category": "",
+   "code": "C3209",
+   "id": "bcd42104-1f22-4b74-926b-0963674895f6",
+   "minimum": 5,
+   "name": "transistor",
+   "price": 50.0,
+   "quantity": 10
+  },
+  {
+   "category": "",
+   "code": "C5885",
+   "id": "3a193f9e-a36d-4fb5-af5a-e8f522df8e58",
+   "minimum": 5,
+   "name": "transistor",
+   "price": 80.0,
+   "quantity": 10
+  },
+  {
+   "category": "",
+   "code": "C3927",
+   "id": "7fd7f048-d91e-4ea1-a851-f13c85bc5036",
+   "minimum": 1,
+   "name": "transistor",
+   "price": 150.0,
+   "quantity": 3
+  },
+  {
+   "category": "",
+   "code": "BU426",
+   "id": "a4a34d6c-c66f-4105-a710-1f7d708ef3c1",
+   "minimum": 2,
+   "name": "transistor",
+   "price": 350.0,
+   "quantity": 6
+  },
+  {
+   "category": "",
+   "code": "4.000",
+   "id": "f8555d45-b50f-455e-8805-1875be09326a",
+   "minimum": 10,
+   "name": "Quartz",
+   "price": 100.0,
+   "quantity": 31
+  },
+  {
+   "category": "",
+   "code": "SF5376",
+   "id": "444d787f-e814-4968-ae2b-aba7316b96d6",
+   "minimum": 2,
+   "name": "Quartz",
+   "price": 120.0,
+   "quantity": 6
+  },
+  {
+   "category": "",
+   "code": "C2785",
+   "id": "381856d3-2303-4cda-a86c-6c23be110f4b",
+   "minimum": 2,
+   "name": "transistor",
+   "price": 120.0,
+   "quantity": 9
+  },
+  {
+   "category": "",
+   "code": "strF6707",
+   "id": "88b71cde-6cb7-496e-95d9-83cd10d79b5b",
+   "minimum": 2,
+   "name": "Switching power splay",
+   "price": 2500.0,
+   "quantity": 5
+  },
+  {
+   "category": "",
+   "code": "NN2646",
+   "id": "d9d0887a-459c-4e03-9649-bdbb993954a4",
+   "minimum": 3,
+   "name": "transistor",
+   "price": 70.0,
+   "quantity": 7
+  },
+  {
+   "category": "",
+   "code": "LD1117",
+   "id": "b59825bf-0487-4c67-8b91-20682ce4655c",
+   "minimum": 3,
+   "name": "Régulateur",
+   "price": 120.0,
+   "quantity": 8
+  },
+  {
+   "category": "",
+   "code": "diac",
+   "id": "00872a76-4ebe-4d52-a261-76430975b0ec",
+   "minimum": 5,
+   "name": "diac",
+   "price": 80.0,
+   "quantity": 7
+  },
+  {
+   "category": "",
+   "code": "TL062",
+   "id": "ee38ff43-e121-4536-be05-c241f95551b1",
+   "minimum": 2,
+   "name": "dual low power jfet",
+   "price": 150.0,
+   "quantity": 3
+  },
+  {
+   "category": "",
+   "code": "PC339",
+   "id": "5133f93f-02ba-4ace-9c58-5c50a17450bc",
+   "minimum": 5,
+   "name": "quad voltage comparator",
+   "price": 100.0,
+   "quantity": 9
+  },
+  {
+   "category": "",
+   "code": "LA7680",
+   "id": "61072d6b-8a6f-4a8d-9d28-96d9dff77f32",
+   "minimum": 2,
+   "name": "TV signal",
+   "price": 450.0,
+   "quantity": 5
+  },
+  {
+   "category": "",
+   "code": "NE592",
+   "id": "f2a1e560-5bd7-4ab5-ab71-6d956b4acc25",
+   "minimum": 1,
+   "name": "Wideband video amplifier",
+   "price": 350.0,
+   "quantity": 2
+  },
+  {
+   "category": "",
+   "code": "D2624/D1651",
+   "id": "57173401-219f-406a-88b8-00ad36c88a46",
+   "minimum": 1,
+   "name": "transistor 1500V/6",
+   "price": 400.0,
+   "quantity": 5
+  },
+  {
+   "category": "",
+   "code": "TBA820",
+   "id": "c67c212c-cc48-4460-b56a-e0154724344c",
+   "minimum": 1,
+   "name": "Audio power amplifier",
+   "price": 100.0,
+   "quantity": 3
+  },
+  {
+   "category": "",
+   "code": "32.768k",
+   "id": "1e0a6edf-c0b0-4081-bcf3-bf1462087d91",
+   "minimum": 2,
+   "name": "quartz",
+   "price": 150.0,
+   "quantity": 10
+  },
+  {
+   "category": "",
+   "code": "2n2646/7",
+   "id": "f60ddf2e-ce25-40f4-8b18-0d3283a9c255",
+   "minimum": 1,
+   "name": "transitsor",
+   "price": 70.0,
+   "quantity": 4
+  },
+  {
+   "category": "",
+   "code": "10R",
+   "id": "cb92e652-01e0-4900-8a97-cf34dd8abd92",
+   "minimum": 10,
+   "name": "ajustable",
+   "price": 30.0,
+   "quantity": 43
+  },
+  {
+   "category": "",
+   "code": "ADJ470r",
+   "id": "611dd0a2-34a8-4b96-aee2-aa12c8bdeda2",
+   "minimum": 15,
+   "name": "ajustable",
+   "price": 30.0,
+   "quantity": 49
+  },
+  {
+   "category": "",
+   "code": "ADJ50R",
+   "id": "b30a4258-9f9f-4b19-be38-3822a9661089",
+   "minimum": 15,
+   "name": "AJUSTABLE",
+   "price": 200.0,
+   "quantity": 50
+  },
+  {
+   "category": "",
+   "code": "ADJ2K",
+   "id": "3f78f933-76e3-4e98-adf9-4794a8f761ea",
+   "minimum": 15,
+   "name": "Ajustable",
+   "price": 30.0,
+   "quantity": 49
+  },
+  {
+   "category": "",
+   "code": "ADJ10K",
+   "id": "9d745f79-8b39-49d3-860f-1bc91a1bcf17",
+   "minimum": 15,
+   "name": "AJUSTABLE",
+   "price": 30.0,
+   "quantity": 97
+  },
+  {
+   "category": "",
+   "code": "ADJ22K",
+   "id": "54bca5c4-d57c-410e-b573-fd9069cecaaa",
+   "minimum": 15,
+   "name": "AJUSTABLE",
+   "price": 30.0,
+   "quantity": 43
+  },
+  {
+   "category": "",
+   "code": "ADJ47K",
+   "id": "4a6fb7ca-d0b9-4cad-aacd-85f84128db77",
+   "minimum": 15,
+   "name": "AJUSTABLE",
+   "price": 30.0,
+   "quantity": 50
+  },
+  {
+   "category": "",
+   "code": "ADJ50K",
+   "id": "6d7f5075-bd7d-46d8-ac46-8129e920fa9f",
+   "minimum": 15,
+   "name": "AJUSTABLE",
+   "price": 200.0,
+   "quantity": 50
+  },
+  {
+   "category": "",
+   "code": "ADJ100K",
+   "id": "eda7d5e6-539f-4942-9065-324b7781553a",
+   "minimum": 15,
+   "name": "AJUSTABLE",
+   "price": 30.0,
+   "quantity": 48
+  },
+  {
+   "category": "",
+   "code": "ADJ220K",
+   "id": "64a00a64-f5a0-4a13-910c-c1742be539e8",
+   "minimum": 15,
+   "name": "AJUSTABLE",
+   "price": 30.0,
+   "quantity": 50
+  },
+  {
+   "category": "",
+   "code": "ADJ220K",
+   "id": "6e04e829-0d0c-4a49-8e15-d412a5949daf",
+   "minimum": 15,
+   "name": "AJUSTABLE",
+   "price": 200.0,
+   "quantity": 50
+  },
+  {
+   "category": "",
+   "code": "ADJ470",
+   "id": "d6cb96a5-d2a8-4115-88b0-4a80a583e0c2",
+   "minimum": 15,
+   "name": "AJUSTABLE",
+   "price": 30.0,
+   "quantity": 49
+  },
+  {
+   "category": "",
+   "code": "POT1K",
+   "id": "8cb1549f-68b7-4568-9851-344d0cc31b09",
+   "minimum": 1,
+   "name": "POTENTIOMETRE",
+   "price": 350.0,
+   "quantity": 1
+  },
+  {
+   "category": "",
+   "code": "POT50K",
+   "id": "bc444566-b964-42a8-82aa-dd933894cb68",
+   "minimum": 5,
+   "name": "POTENTIOMETRE",
+   "price": 150.0,
+   "quantity": 1
+  },
+  {
+   "category": "",
+   "code": "POT100K",
+   "id": "6518d575-76d4-40ea-9862-a50393fd5ef3",
+   "minimum": 5,
+   "name": "POTENTIOMETRE",
+   "price": 350.0,
+   "quantity": 1
+  },
+  {
+   "category": "",
+   "code": "POT500K",
+   "id": "2e5e7cc1-405e-405f-9491-90889b5515d4",
+   "minimum": 5,
+   "name": "POTENTIOMETRE",
+   "price": 350.0,
+   "quantity": 2
+  },
+  {
+   "category": "",
+   "code": "POT100R",
+   "id": "b0d2de24-c41f-4439-a307-82e7d7388025",
+   "minimum": 5,
+   "name": "POTENTIOMETRE",
+   "price": 350.0,
+   "quantity": 4
+  },
+  {
+   "category": "",
+   "code": "0.1A",
+   "id": "a8293a3d-3e44-4758-a861-68dd8845cec6",
+   "minimum": 15,
+   "name": "fusible",
+   "price": 20.0,
+   "quantity": 54
+  },
+  {
+   "category": "",
+   "code": "F0.2A",
+   "id": "504d5cc1-318e-4f04-95ea-50a933ea44d7",
+   "minimum": 15,
+   "name": "FUSIBLE",
+   "price": 20.0,
+   "quantity": 169
+  },
+  {
+   "category": "",
+   "code": "0.63A",
+   "id": "bca95f67-1761-4400-9deb-f30a6303d8bf",
+   "minimum": 15,
+   "name": "Fusible",
+   "price": 20.0,
+   "quantity": 57
+  },
+  {
+   "category": "",
+   "code": "F1A",
+   "id": "a32ebae8-f910-4fca-a970-5213be6139ee",
+   "minimum": 15,
+   "name": "FUSIBLE",
+   "price": 20.0,
+   "quantity": 184
+  },
+  {
+   "category": "",
+   "code": "F2A",
+   "id": "0322ee39-764b-49f2-ac53-302b7723011b",
+   "minimum": 5,
+   "name": "Fusible",
+   "price": 20.0,
+   "quantity": 21
+  },
+  {
+   "category": "",
+   "code": "F0.5A",
+   "id": "77725d23-55e0-4666-8190-fe2357535e66",
+   "minimum": 15,
+   "name": "Fusible",
+   "price": 20.0,
+   "quantity": 39
+  },
+  {
+   "category": "",
+   "code": "F5A",
+   "id": "0522320f-a291-44ab-b59c-8e213b3c573c",
+   "minimum": 5,
+   "name": "fusuble",
+   "price": 0.0,
+   "quantity": 5
+  },
+  {
+   "category": "",
+   "code": "F6A",
+   "id": "0c81490d-1a24-42ad-b776-3eb870a309de",
+   "minimum": 15,
+   "name": "FUSUBLE CERAMIQUE",
+   "price": 500.0,
+   "quantity": 51
+  },
+  {
+   "category": "",
+   "code": "ADJ1MG",
+   "id": "e79656e6-1d69-4212-9d92-28fd3470c296",
+   "minimum": 15,
+   "name": "AJUSTABLE",
+   "price": 200.0,
+   "quantity": 48
+  },
+  {
+   "category": "",
+   "code": "3.579545",
+   "id": "1fa525f0-6bb1-440a-b833-6b825c7c5f86",
+   "minimum": 15,
+   "name": "Quart",
+   "price": 100.0,
+   "quantity": 52
+  },
+  {
+   "category": "",
+   "code": "D2012",
+   "id": "581b2630-dfee-4275-a9c4-8a8585511e52",
+   "minimum": 15,
+   "name": "TRANSISTOR",
+   "price": 50.0,
+   "quantity": 4
+  }
+ ]
+}
