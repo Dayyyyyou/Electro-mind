@@ -15,7 +15,7 @@
    "id": "34576178-5e18-4d40-9bf4-b3de24d839fe",
    "minimum": 15,
    "name": "resisstance",
-   "price": 5.0,
+   "price": 10.0,
    "quantity": 100
   },
   {
@@ -584,6 +584,15 @@
    "name": "TRANSISTOR",
    "price": 50.0,
    "quantity": 4
+  },
+  {
+   "category": "",
+   "code": "nnnnnnn",
+   "id": "d4a3d822-1d0c-4ab2-bb2c-851989bdf855",
+   "minimum": 15,
+   "name": "nnnnnnnn",
+   "price": 25000.0,
+   "quantity": 16
   }
  ]
 }
