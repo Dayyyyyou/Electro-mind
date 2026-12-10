@@ -593,6 +593,15 @@
    "name": "nnnnnnnn",
    "price": 25000.0,
    "quantity": 16
+  },
+  {
+   "category": "",
+   "code": "aaaaaa",
+   "id": "1c35d509-60f5-418c-a079-f82f9f458d0d",
+   "minimum": 15,
+   "name": "aaaaa",
+   "price": 1000000.0,
+   "quantity": 17
   }
  ]
 }
