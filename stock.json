@@ -584,6 +584,15 @@
    "name": "TRANSISTOR",
    "price": 50.0,
    "quantity": 4
+  },
+  {
+   "category": "",
+   "code": "dfghjk",
+   "id": "75005287-4ab1-402a-ac1d-fe602ef3e986",
+   "minimum": 15,
+   "name": "dayyyyyou",
+   "price": 2000.0,
+   "quantity": 20
   }
  ]
 }
