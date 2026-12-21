@@ -7,7 +7,7 @@
    "minimum": 5,
    "name": "capteur hall",
    "price": 250.0,
-   "quantity": 3
+   "quantity": 15
   },
   {
    "category": "",
@@ -250,7 +250,7 @@
    "minimum": 3,
    "name": "Régulateur",
    "price": 120.0,
-   "quantity": 3
+   "quantity": 2
   },
   {
    "category": "",
@@ -584,6 +584,15 @@
    "name": "TRANSISTOR",
    "price": 50.0,
    "quantity": 4
+  },
+  {
+   "category": "",
+   "code": "2n5551",
+   "id": "0272e2e0-d0c6-401e-b00f-428c84751025",
+   "minimum": 5,
+   "name": "transitor",
+   "price": 50.0,
+   "quantity": 30
   }
  ]
 }
