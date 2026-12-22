@@ -593,6 +593,15 @@
    "name": "transitor",
    "price": 50.0,
    "quantity": 27
+  },
+  {
+   "category": "",
+   "code": "12v",
+   "id": "dbcc38c5-b046-4086-868a-d62b18588850",
+   "minimum": 2,
+   "name": "diode ziner",
+   "price": 30.0,
+   "quantity": 9
   }
  ]
 }
