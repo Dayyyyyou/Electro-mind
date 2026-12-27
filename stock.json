@@ -592,7 +592,7 @@
    "minimum": 5,
    "name": "transitor",
    "price": 50.0,
-   "quantity": 27
+   "quantity": 26
   },
   {
    "category": "",
@@ -611,6 +611,15 @@
    "name": "regulateur",
    "price": 160.0,
    "quantity": 9
+  },
+  {
+   "category": "",
+   "code": "68uf450v",
+   "id": "b2c5239d-cdc9-4477-ae5b-1801d74a9448",
+   "minimum": 2,
+   "name": "condensateur",
+   "price": 200.0,
+   "quantity": 5
   }
  ]
 }
