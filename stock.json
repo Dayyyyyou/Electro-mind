@@ -620,6 +620,24 @@
    "name": "condensateur",
    "price": 200.0,
    "quantity": 5
+  },
+  {
+   "category": "",
+   "code": "100uf400v",
+   "id": "3fc8d550-2d0e-455c-89ae-86de80fbbb4d",
+   "minimum": 2,
+   "name": "condensateur",
+   "price": 300.0,
+   "quantity": 5
+  },
+  {
+   "category": "",
+   "code": "33uf400v",
+   "id": "e18af366-44c3-4377-aeb7-dacecfc008d7",
+   "minimum": 2,
+   "name": "condensateur",
+   "price": 150.0,
+   "quantity": 6
   }
  ]
 }
